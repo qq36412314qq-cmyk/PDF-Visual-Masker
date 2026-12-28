@@ -42,6 +42,12 @@ An enterprise-grade visual PDF batch masking tool with multiple masking modes, O
 
 ---
 
+## 📸 Screenshot
+
+![PDF Visual Masker Main Interface](ScreenShot.png)
+
+---
+
 ## 🚀 Quick Start
 
 ### Requirements

@@ -42,6 +42,12 @@
 
 ---
 
+## 📸 主界面预览
+
+![PDF Visual Masker 主界面](ScreenShot.png)
+
+---
+
 ## 🚀 快速开始
 
 ### 环境要求
