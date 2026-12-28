@@ -1,0 +1,46 @@
+{
+  "title_keywords": [
+    "Additional tax",
+    "You no longer",
+    "Your PAYG",
+    "Income Tax Account",
+    "Notice of",
+    "Income"
+  ],
+  "subject_keywords": [
+    "MR",
+    "MRS",
+    "MISS",
+    "PTY LTD",
+    "PTY. LTD.",
+    "MS"
+  ],
+  "date_keywords": [
+    "DATE",
+    "DATE:",
+    "DATE OF",
+    "DATE ISSUED",
+    "ISSUED ON",
+    "INVOICE DATE",
+    "BILL DATE",
+    "STATEMENT DATE",
+    "DATED",
+    "DATED:",
+    "PERIOD ENDING",
+    "PERIOD START",
+    "YEAR ENDED",
+    "FINANCIAL YEAR",
+    "日期",
+    "發票日期",
+    "單據日期",
+    "Date of issue"
+  ],
+  "pobox_patterns": [
+    "PO\\s+BOX",
+    "P\\.O\\.\\s+BOX",
+    "POST\\s+BOX",
+    "POST\\s+OFFICE\\s+BOX",
+    "PO\\s+BOX\\s+\\d+",
+    "P\\.O\\.\\s+BOX\\s+\\d+"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "enabled": false,
+  "title_keywords": [
+    "Note of",
+    "Notice"
+  ],
+  "name_keywords": [
+    "MR",
+    "MRS",
+    "MS"
+  ],
+  "date_keywords": [
+    "Date of issue"
+  ],
+  "tfn_keywords": [
+    "Tax file number",
+    "TFN"
+  ],
+  "our_ref_keywords": [
+    "Our reference"
+  ],
+  "include_keyword_title": true,
+  "include_keyword_name": true,
+  "include_keyword_date": false,
+  "include_keyword_tfn": false,
+  "include_keyword_our_ref": false
+}

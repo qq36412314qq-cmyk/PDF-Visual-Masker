@@ -1,0 +1,24 @@
+{
+  "title_keywords": [
+    "Additional tax",
+    "You no longer",
+    "Your PAYG",
+    "Income Tax Account",
+    "Notice of"
+  ],
+  "subject_keywords": [
+    "MR",
+    "MRS",
+    "MISS",
+    "PTY LTD",
+    "PTY. LTD."
+  ],
+  "pobox_patterns": [
+    "PO\\s+BOX",
+    "P\\.O\\.\\s+BOX",
+    "POST\\s+BOX",
+    "POST\\s+OFFICE\\s+BOX",
+    "PO\\s+BOX\\s+\\d+",
+    "P\\.O\\.\\s+BOX\\s+\\d+"
+  ]
+}

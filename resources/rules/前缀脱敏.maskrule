@@ -1,0 +1,19 @@
+{
+  "rule_id": "R20260520153100",
+  "rule_name": "前缀脱敏",
+  "mask_type": "block",
+  "mosaic_size": 15,
+  "blur_strength": 5,
+  "use_ocr": false,
+  "use_prefix_mask": true,
+  "match_prefixes": [
+    "Tax file number",
+    "TFN"
+  ],
+  "mask_length": 15,
+  "use_regex_mask": false,
+  "regex_patterns": [],
+  "page_regions": {},
+  "match_prefix": "",
+  "regex_pattern": ""
+}

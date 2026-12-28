@@ -1,0 +1,9 @@
+PyQt6>=6.8.0
+PyMuPDF>=1.25.0
+paddlepaddle>=2.6.0
+paddleocr>=2.8.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
+pyinstaller>=6.0.0

@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+env/
+venv/
+ENV/
+resources/temp/*
+resources/logs/*.log
+resources/outputs/*
+!resources/.gitkeep
+.DS_Store
+*.qm
+*.spec
+
+# Trae IDE 配置目录
+.trae/
+
+# PyInstaller 缓存
+.pyinstaller/
+
+# 测试文件
+test_*.pdf
+test_*.png
+
+# 演示文件
+Demo.png
+
+# 临时文件
+*.tmp
+*.temp
+*.bak

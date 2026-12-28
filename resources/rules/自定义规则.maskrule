@@ -1,0 +1,18 @@
+{
+  "rule_id": "R20260524095924",
+  "rule_name": "自定义规则",
+  "mask_type": "block",
+  "mosaic_size": 15,
+  "blur_strength": 5,
+  "use_ocr": false,
+  "use_prefix_mask": false,
+  "match_prefixes": [],
+  "mask_length": 0,
+  "use_regex_mask": false,
+  "regex_patterns": [],
+  "page_regions": {
+    "1": []
+  },
+  "match_prefix": "",
+  "regex_pattern": ""
+}

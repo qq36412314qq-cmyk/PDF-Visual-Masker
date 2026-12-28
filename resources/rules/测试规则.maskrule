@@ -1,0 +1,21 @@
+{
+  "rule_id": "R20260519154701",
+  "rule_name": "测试规则",
+  "mask_type": "block",
+  "mosaic_size": 15,
+  "blur_strength": 5,
+  "use_ocr": false,
+  "match_prefixes": [
+    "Tax file number",
+    "TFN"
+  ],
+  "mask_length": 15,
+  "regex_patterns": [],
+  "page_regions": {
+    "1-5": []
+  },
+  "match_prefix": "",
+  "regex_pattern": "",
+  "use_prefix_mask": true,
+  "use_regex_mask": false
+}
